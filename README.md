@@ -3,7 +3,7 @@
 A simple app which allows you to create custom pomodoro timers.
 ## 🚀 Demo
 
-[Live Demo](https://pomodoro-iliyan.netlify.app/)
+[Live Demo](https://markdown-preview-iliyan.netlify.app/)
 
 ## 💻 Built With
 * [React](https://reactjs.org/)
